@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "autorun-mod",
+	"version": "${version}",
+	"name": "AutoRun mod",
+	"description": "This Mod Toggle Auto Run If You Press The Button!",
+	"authors": [
+		"svgFX"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/autorun-mod/icon.png",
+	"environment": "client",
+	"entrypoints": {
+         "client": [
+           "autorun.mod.AutoRunClient"
+         ],
+		"main": [
+			"autorun.mod.AutoRunMod"
+		],
+		"fabric-datagen": [
+			"autorun.mod.AutoRunModDataGenerator"
+		]
+
+	},
+	"mixins": [
+		"autorun-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
